@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');
+@import "tailwindcss";
+
+
+
+@theme{
+    --font-pinyon : "Pinyon Script", cursive;
+}
+@layer components {
+    .btn{
+        @apply bg-amber-500 text-5xl
+    }
+    .style{
+        @apply text-white 
+    }
+}
